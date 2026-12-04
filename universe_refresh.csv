@@ -1,3 +1,3 @@
 market,checked_at,status,discovered,added,total,new_symbols,source,error
-BIST,2026-12-04T15:41:16.833670+00:00,success,760,0,827,[],https://www.kap.org.tr/tr/bist-sirketler,
-US,2026-12-04T15:41:17.263066+00:00,success,5582,7,7318,"[""AGXI"", ""ELRY"", ""FDVS"", ""NLST"", ""NTH"", ""RACV"", ""SUPA""]",https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
+BIST,2026-12-04T23:31:13.875320+00:00,success,760,0,827,[],https://www.kap.org.tr/tr/bist-sirketler,
+US,2026-12-04T23:31:14.025989+00:00,success,5582,0,7318,[],https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
