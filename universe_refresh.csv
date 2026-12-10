@@ -1,3 +1,3 @@
 market,checked_at,status,discovered,added,total,new_symbols,source,error
-BIST,2026-12-09T23:30:01.284918+00:00,success,760,0,827,[],https://www.kap.org.tr/tr/bist-sirketler,
-US,2026-12-09T23:30:02.120077+00:00,success,5579,0,7325,[],https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
+BIST,2026-12-10T23:30:33.098477+00:00,success,760,0,827,[],https://www.kap.org.tr/tr/bist-sirketler,
+US,2026-12-10T23:30:33.249708+00:00,success,5578,2,7327,"[""AOMC"", ""NACB""]",https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
