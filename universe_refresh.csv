@@ -1,3 +1,3 @@
 market,checked_at,status,discovered,added,total,new_symbols,source,error
-BIST,2026-12-13T23:30:04.856776+00:00,success,760,0,827,[],https://www.kap.org.tr/tr/bist-sirketler,
-US,2026-12-13T23:30:05.029975+00:00,success,5576,0,7328,[],https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
+BIST,2026-12-14T23:30:01.317601+00:00,success,760,0,827,[],https://www.kap.org.tr/tr/bist-sirketler,
+US,2026-12-14T23:30:01.484114+00:00,success,5578,4,7332,"[""AASE"", ""AVRX"", ""FBLL"", ""FMND""]",https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
