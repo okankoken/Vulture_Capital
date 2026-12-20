@@ -1,3 +1,3 @@
 market,checked_at,status,discovered,added,total,new_symbols,source,error
-BIST,2026-12-17T23:30:01.307084+00:00,success,760,0,827,[],https://www.kap.org.tr/tr/bist-sirketler,
-US,2026-12-17T23:30:01.483294+00:00,success,5575,0,7335,[],https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
+BIST,2026-12-20T11:50:56.480292+00:00,success,760,0,827,[],https://www.kap.org.tr/tr/bist-sirketler,
+US,2026-12-20T11:50:56.639236+00:00,success,5573,1,7336,"[""FFM""]",https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
