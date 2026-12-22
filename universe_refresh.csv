@@ -1,3 +1,3 @@
 market,checked_at,status,discovered,added,total,new_symbols,source,error
-BIST,2026-12-21T23:30:01.869602+00:00,success,761,1,828,"[""ALNTF.IS""]",https://www.kap.org.tr/tr/bist-sirketler,
-US,2026-12-21T23:30:02.012350+00:00,success,5570,0,7336,[],https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
+BIST,2026-12-22T23:30:01.512541+00:00,success,761,0,828,[],https://www.kap.org.tr/tr/bist-sirketler,
+US,2026-12-22T23:30:01.721808+00:00,success,5569,2,7338,"[""AATD"", ""ENGY""]",https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
