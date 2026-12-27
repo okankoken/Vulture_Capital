@@ -1,3 +1,3 @@
 market,checked_at,status,discovered,added,total,new_symbols,source,error
-BIST,2026-12-27T19:10:17.221166+00:00,success,762,1,829,"[""DENIZ.IS""]",https://www.kap.org.tr/tr/bist-sirketler,
-US,2026-12-27T19:10:24.070387+00:00,success,5565,2,7340,"[""IPXX"", ""OAKH""]",https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
+BIST,2026-12-27T19:20:43.711767+00:00,success,762,0,829,[],https://www.kap.org.tr/tr/bist-sirketler,
+US,2026-12-27T19:20:43.932351+00:00,success,5565,0,7340,[],https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
