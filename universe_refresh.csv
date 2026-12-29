@@ -1,3 +1,3 @@
 market,checked_at,status,discovered,added,total,new_symbols,source,error
-BIST,2026-12-28T23:30:01.439341+00:00,success,762,0,829,[],https://www.kap.org.tr/tr/bist-sirketler,
-US,2026-12-28T23:30:01.620212+00:00,success,5565,3,7343,"[""AXMVV"", ""FLEXV"", ""MTXL""]",https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
+BIST,2026-12-29T23:30:01.612479+00:00,success,755,0,829,[],https://www.kap.org.tr/tr/bist-sirketler,
+US,2026-12-29T23:30:01.764665+00:00,success,5565,6,7349,"[""AMBX"", ""EIGQ"", ""GLTK"", ""HTI"", ""KBR-V"", ""TZIC-V""]",https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,
